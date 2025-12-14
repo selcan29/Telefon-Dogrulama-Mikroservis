@@ -1,0 +1,7 @@
+target/
+*.class
+.mvn/
+.vscode/
+.DS_Store
+*.log
+api/target/
